@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Builds the LAME MP3 encoder libraries that NovaWeb's MP3 recorder loads
-# with dart:ffi (NEXT_VERSION 0.7.7 item 34). See app/native/lame/README.md.
+# NovaWeb loads the library at run time; nothing of LAME is compiled into NovaWeb.
 #
 #   macOS arm64 and x86_64:             native/lame/macos-{arm64,x64}/libmp3lame.dylib
 #   Windows x64 (MinGW-w64 cross):      native/lame/windows-x64/libmp3lame.dll
