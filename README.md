@@ -17,6 +17,7 @@ Everything is on the [**latest release**](../../releases/latest). Older versions
 | Emulator for Windows, no installer | `novaweb-emulator-<version>-windows-x64.zip` | |
 | **Emulator in a browser** (Windows, Mac, Linux) | `novaweb-emulator-<version>-web.zip` | Unzip and run the launcher inside. This is the way to try NovaWeb on a Mac today. |
 | Tester guide | `NovaWeb_Beta_Guide_<version>.pdf` | Read this first. Also in [guides/](guides/). |
+| Emulator guide | `NovaWeb_Emulator_Guide_<version>.pdf` | For the emulator. Also in [guides/](guides/). |
 | Overview video | `NovaWeb_Beta_<version>_Overview.mp4` | About five minutes. The same video plays from **What's New?** inside the app. |
 | Checksums | `SHA256SUMS.txt` | To check a download. |
 
