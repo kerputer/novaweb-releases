@@ -22,7 +22,7 @@ NovaWeb is not a Zaxcom product and is not supported by Zaxcom. Do not contact Z
 ## What you may not do
 
 - Sell the software or charge for access to it.
-- Modify, decompile or reverse engineer it, except where the law gives you that right regardless of these terms, and except for the third-party parts whose own licences allow it (see THIRD-PARTY-NOTICES.md).
+- Modify, decompile or reverse engineer it, except where the law gives you that right regardless of these terms, and except for the third-party parts whose own licences allow it (see the third-party notices).
 - Remove or change these terms, the notices, or the names of its makers.
 
 All other rights are reserved by Trionic Industries.

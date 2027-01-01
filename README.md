@@ -2,7 +2,7 @@
 
 NovaWeb runs on a computer and controls a Zaxcom Nova or Nova 2 recorder by touch: meters, receivers, scene and take, routing, inputs, tracks and a sound report. This page is where to get it.
 
-> **Beta software.** NovaWeb controls a real recorder and can change its settings. It may have faults that affect your recorder or your recordings. Try it on your own setup before you rely on it, and never rely on it alone for a recording that matters. It comes with no warranty; you use it at your own risk. **NovaWeb is not a Zaxcom product.** See [TERMS.md](TERMS.md).
+> **Beta software.** NovaWeb controls a real recorder and can change its settings. It may have faults that affect your recorder or your recordings. Try it on your own setup before you rely on it, and never rely on it alone for a recording that matters. It comes with no warranty; you use it at your own risk. **NovaWeb is not a Zaxcom product.** See the [terms of use](TERMS.md) ([PDF](documents/NovaWeb_Terms_of_Use.pdf)).
 
 ## Downloads
 
@@ -39,7 +39,19 @@ On Linux, finding the Nova, connecting and reading its settings have been tried 
 
 ## What is new
 
-See [CHANGELOG.md](CHANGELOG.md).
+See the [changelog](CHANGELOG.md) ([PDF](documents/NovaWeb_Changelog.pdf)).
+
+## Documents
+
+Each opens as a page in your browser; the PDF is the same text to download or print.
+
+| Document | Read here | PDF |
+|---|---|---|
+| Tester guide (Beta) | | [PDF](guides/NovaWeb_Beta_Guide_1.02.pdf) |
+| Emulator guide | | [PDF](guides/NovaWeb_Emulator_Guide_1.0.2.pdf) |
+| What is new | [Changelog](CHANGELOG.md) | [PDF](documents/NovaWeb_Changelog.pdf) |
+| Terms of use | [Terms](TERMS.md) | [PDF](documents/NovaWeb_Terms_of_Use.pdf) |
+| Third-party software and fonts | [Notices](THIRD-PARTY-NOTICES.md) | [PDF](documents/NovaWeb_Third_Party_Notices.pdf) |
 
 ## Problems and ideas
 
@@ -49,7 +61,7 @@ What an upload contains, and what never leaves your computer, is in the tester g
 
 ## Licences
 
-- NovaWeb itself: [TERMS.md](TERMS.md).
-- Software and fonts that come with it: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+- NovaWeb itself: [terms of use](TERMS.md) ([PDF](documents/NovaWeb_Terms_of_Use.pdf)).
+- Software and fonts that come with it: [third-party notices](THIRD-PARTY-NOTICES.md) ([PDF](documents/NovaWeb_Third_Party_Notices.pdf)).
 
 NovaWeb is made by Trionic Industries. Zaxcom, Nova, Aria and Oasis are names of Zaxcom's products and are used here only to say what NovaWeb works with.
