@@ -28,12 +28,14 @@ The newest version is first. The Beta and the emulator share a version: the Beta
 - The Windows installer uses one Start menu group, "NovaWeb Beta", and removes older guides when it updates.
 - A new overview video (What's New?).
 - First experimental Linux build.
+- First experimental Mac build (added 1 January 2027): Intel and Apple Silicon. Tested against a simulated port only; not yet tried on a real recorder.
 
 **Known limits**
 - After formatting or swapping a card, use a fresh folder name before recording the same scene and take numbers again. NovaWeb may otherwise continue the earlier report.
 - Touch on a second monitor has not been tested yet.
 - Not in the second window yet: the MP3 recorder, RX-8 modules and the app's full pages.
 - Linux: changing settings and REC / STOP have not been tried on a real recorder.
+- Mac: nothing has been tried on a real recorder yet.
 
 ## Beta 1.01 / emulator 1.0.1 (22 December 2026)
 
